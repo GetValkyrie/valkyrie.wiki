@@ -3,6 +3,7 @@ Valkyrie is built on a number Ansible roles, (faux) Vagrant plugins, and other c
 | TravisCI | Github | Description |
 |---|---|---|
 | [![Build Status](https://travis-ci.org/GetValkyrie/ansible-role-valkyrie.svg?branch=master)](https://travis-ci.org/GetValkyrie/ansible-role-valkyrie) | [Ansible Role: Valkyrie](https://github.com/GetValkyrie/ansible-role-valkyrie) | Integrate components. |
+| [![Build Status](https://travis-ci.org/GetValkyrie/ansible-role-skynet.svg?branch=master)](https://travis-ci.org/GetValkyrie/ansible-role-skyne) | [Ansible Role: Skynet](https://github.com/GetValkyrie/ansible-role-skynet) | Install Skynet queue. |
 | [![Build Status](https://travis-ci.org/GetValkyrie/ansible-role-aegir.svg?branch=master)](https://travis-ci.org/GetValkyrie/ansible-role-aegir) | [Ansible Role: Aegir](https://github.com/GetValkyrie/ansible-role-aegir) | Install Aegir. |
 | [![Build Status](https://travis-ci.org/GetValkyrie/ansible-role-drush.svg?branch=master)](https://travis-ci.org/GetValkyrie/ansible-role-drush) | [Ansible Role: Drush](https://github.com/GetValkyrie/ansible-role-drush) | Install Drush. |
 | [![Build Status](https://travis-ci.org/GetValkyrie/valkyrie-mount.svg?branch=master)](https://travis-ci.org/GetValkyrie/valkyrie-mount) | [Valkyrie: Mount](https://github.com/GetValkyrie/valkyrie-mount) | NFS handling for local dev. |
