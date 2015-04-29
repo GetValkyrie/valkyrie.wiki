@@ -3,7 +3,8 @@ Valkyrie is built on a number of Ansible roles, (faux) Vagrant plugins, and othe
 | TravisCI | Github | Description |
 |---|---|---|
 | [![Build Status](https://travis-ci.org/GetValkyrie/ansible-role-valkyrie.svg?branch=master)](https://travis-ci.org/GetValkyrie/ansible-role-valkyrie) | [Ansible Role: Valkyrie](https://github.com/GetValkyrie/ansible-role-valkyrie) | Integrate components. |
-| [![Build Status](https://travis-ci.org/GetValkyrie/ansible-role-skynet.svg?branch=master)](https://travis-ci.org/GetValkyrie/ansible-role-skyne) | [Ansible Role: Skynet](https://github.com/GetValkyrie/ansible-role-skynet) | Install Skynet queue. |
+| [![Build Status](https://travis-ci.org/GetValkyrie/ansible-role-skynet.svg?branch=master)](https://travis-ci.org/GetValkyrie/ansible-role-skynet) | [Ansible Role: Skynet](https://github.com/GetValkyrie/ansible-role-skynet) | Install Skynet queue. |
+| [![Build Status](https://travis-ci.org/GetValkyrie/ansible-role-shinken.svg?branch=master)](https://travis-ci.org/GetValkyrie/ansible-role-shinken) | [Ansible Role: Shinken](https://github.com/GetValkyrie/ansible-role-shinken) | Install Shinken monitoring. |
 | [![Build Status](https://travis-ci.org/GetValkyrie/ansible-role-aegir.svg?branch=master)](https://travis-ci.org/GetValkyrie/ansible-role-aegir) | [Ansible Role: Aegir](https://github.com/GetValkyrie/ansible-role-aegir) | Install Aegir. |
 | [![Build Status](https://travis-ci.org/GetValkyrie/ansible-role-aegir-cluster-node.svg?branch=master)](https://travis-ci.org/GetValkyrie/ansible-role-aegir-cluster-node) | [Ansible Role: Aegir Cluster Node](https://github.com/GetValkyrie/ansible-role-aegir-cluster-node) | Configure an Aegir cluster node. |
 | [![Build Status](https://travis-ci.org/GetValkyrie/ansible-role-drush.svg?branch=master)](https://travis-ci.org/GetValkyrie/ansible-role-drush) | [Ansible Role: Drush](https://github.com/GetValkyrie/ansible-role-drush) | Install Drush. |
